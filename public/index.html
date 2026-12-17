@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Workout Logger</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Workout Logger</h1>
+      <p class="subtitle">Log exercises, filter by muscle group, and inspect individual workouts.</p>
+    </header>
+
+    <section class="card">
+      <h2>Add Workout</h2>
+      <form id="workout-form" novalidate>
+        <div class="grid">
+          <label>
+            Exercise
+            <input type="text" name="exercise" placeholder="Bench Press" required />
+          </label>
+          <label>
+            Muscle Group
+            <input type="text" name="muscleGroup" placeholder="chest" required />
+          </label>
+          <label>
+            Weight (kg)
+            <input type="number" name="weightKg" step="0.5" min="0" max="1000" placeholder="60" required />
+          </label>
+          <label>
+            Sets
+            <input type="number" name="sets" min="1" max="100" placeholder="4" required />
+          </label>
+          <label>
+            Reps
+            <input type="number" name="reps" min="1" max="1000" placeholder="10" required />
+          </label>
+          <label>
+            Date
+            <input type="date" name="date" required />
+          </label>
+          <label>
+            Tags (comma-separated)
+            <input type="text" name="tags" placeholder="strength, barbell" />
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" name="completed" checked />
+            Completed
+          </label>
+        </div>
+        <button type="submit">Save Workout</button>
+      </form>
+      <p id="form-status" class="status" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="card">
+      <div class="toolbar">
+        <h2>Workouts</h2>
+        <div class="filter-group">
+          <input type="text" id="filter-muscle" placeholder="Filter by muscleGroup (e.g. chest)" />
+          <button type="button" id="apply-filter">Filter</button>
+          <button type="button" id="reset-filter" class="secondary">Reset</button>
+        </div>
+      </div>
+      <div id="workouts-list" class="workouts-list"></div>
+    </section>
+
+    <section id="detail-panel" class="card hidden">
+      <div class="toolbar">
+        <h2>Workout Details</h2>
+        <button type="button" id="close-detail" class="secondary">Close</button>
+      </div>
+      <pre id="detail-json" class="detail-json"></pre>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

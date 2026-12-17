@@ -1,0 +1,29 @@
+[
+  {
+    "id": "0c99e940-cfca-47db-aa42-65a49306cf4c",
+    "exercise": "Bench Press",
+    "muscleGroup": "chest",
+    "weightKg": 75,
+    "sets": 4,
+    "reps": 9,
+    "date": "2026-12-17",
+    "completed": true,
+    "tags": [],
+    "createdAt": "2026-12-17T17:30:07.699Z"
+  },
+  {
+    "id": "a8e4b2ef-18ae-4ddb-92ef-484239406e9b",
+    "exercise": "Bench Press",
+    "muscleGroup": "chest",
+    "weightKg": 75,
+    "sets": 4,
+    "reps": 9,
+    "date": "2026-12-17",
+    "completed": true,
+    "tags": [
+      "strength",
+      "barbell"
+    ],
+    "createdAt": "2026-12-17T17:31:44.250Z"
+  }
+]
